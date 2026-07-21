@@ -1,0 +1,5 @@
+# Ignore sensitive DB credentials
+includes/db.php
+
+# Ignore Composer dependencies (if used)
+vendor/
